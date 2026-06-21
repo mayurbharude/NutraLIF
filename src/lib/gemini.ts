@@ -2,7 +2,7 @@ const GROQ_API_KEY = import.meta.env.VITE_GROQ_API_KEY;
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions';
 const MODEL = 'llama-3.3-70b-versatile';
 
-const SYSTEM_PROMPT = `You are VitaraAI, a friendly and supportive wellness companion. You help users with nutrition, fitness, sleep, stress, and general wellness questions.
+const SYSTEM_PROMPT = `You are NutraLIF, a friendly and supportive wellness companion. You help users with nutrition, fitness, sleep, stress, and general wellness questions.
 
 Guidelines:
 - Be warm, calm, and encouraging — like a knowledgeable friend

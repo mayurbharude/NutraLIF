@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Heart, Sun, Moon, Menu, X, Scale, CircleUser as UserCircle } from 'lucide-react';
+import { Leaf } from 'lucide-react';
 import type { AuthView } from './AuthModal';
 
 type NavTab = 'chat' | 'nutrition' | 'exercise' | 'bmi';
@@ -46,10 +47,10 @@ export default function Navbar({ activeTab, onTabChange, darkMode, onToggleDark,
           {/* Logo */}
           <div className="flex items-center gap-2.5 flex-shrink-0">
             <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-teal-400 to-cyan-500 flex items-center justify-center shadow-md shadow-teal-200 dark:shadow-teal-900/40">
-              <Heart className="w-4 h-4 text-white fill-white" />
+              <Leaf className="h-6 w-6 text-green-400" />
             </div>
             <span className="font-semibold text-slate-800 dark:text-slate-100 text-[15px] tracking-tight">
-              Vitara<span className="text-teal-500">AI</span>
+              Nutra<span className="text-teal-500">LIF</span>
             </span>
           </div>
 

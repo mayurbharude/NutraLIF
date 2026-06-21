@@ -131,7 +131,7 @@ function SignupContent({ onClose, onSwitch, onAuthSuccess }: { onClose: () => vo
           <X className="w-4 h-4" />
         </button>
       </div>
-      <p className="px-6 pb-4 text-sm text-slate-500 dark:text-slate-400">Start your wellness journey with VitaraAI.</p>
+      <p className="px-6 pb-4 text-sm text-slate-500 dark:text-slate-400">Start your wellness journey with NutraLIF.</p>
 
       <div className="px-6 pb-6 flex flex-col gap-4">
         <div className="relative">
